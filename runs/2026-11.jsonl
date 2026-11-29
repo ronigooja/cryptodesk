@@ -1212,3 +1212,4 @@
 {"changed": 36, "errors": [], "facts": 36, "group": "market", "missing": 0, "started": "2026-11-29T22:03:18Z", "unchanged": 0}
 {"changed": 1, "errors": [], "facts": 171, "group": "news", "missing": 0, "skipped": 0, "started": "2026-11-29T22:13:19Z", "unchanged": 170}
 {"changed": 36, "errors": [], "facts": 36, "group": "market", "missing": 0, "started": "2026-11-29T23:03:22Z", "unchanged": 0}
+{"changed": 2, "errors": [], "facts": 171, "group": "news", "missing": 0, "skipped": 0, "started": "2026-11-29T23:13:20Z", "unchanged": 169}
