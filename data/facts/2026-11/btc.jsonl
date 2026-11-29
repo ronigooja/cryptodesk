@@ -10489,3 +10489,5 @@
 {"as_of": "2026-11-29T01:03:22Z", "coin": "btc", "fetched_at": "2026-11-29T01:03:18Z", "id": "deribit.btc.perp_mark_price", "metric": "perp_mark_price", "reason": null, "source": "deribit", "status": "ok", "unit": "USD", "value": 59194.96}
 {"as_of": "2026-11-29T01:03:22Z", "coin": "btc", "fetched_at": "2026-11-29T01:03:18Z", "id": "deribit.btc.funding_rate_8h", "metric": "funding_rate_8h", "reason": null, "source": "deribit", "status": "ok", "unit": "fraction", "value": -9e-08}
 {"as_of": "2026-11-29T01:00:00Z", "coin": "btc", "fetched_at": "2026-11-29T01:03:18Z", "id": "deribit.btc.dvol", "metric": "dvol", "reason": null, "source": "deribit", "status": "ok", "unit": "percent", "value": 54.74}
+{"as_of": "2026-11-27T00:00:00Z", "coin": "btc", "fetched_at": "2026-11-29T01:30:23Z", "id": "coinmetrics.btc.mvrv", "metric": "mvrv", "reason": null, "source": "coinmetrics", "status": "ok", "unit": "ratio", "value": 1.128892496694555}
+{"as_of": null, "coin": "btc", "fetched_at": "2026-11-29T01:30:23Z", "id": "mempool.btc.hashrate", "metric": "hashrate", "reason": null, "source": "mempool", "status": "ok", "unit": "H/s", "value": 1.004479256103654e+21}
