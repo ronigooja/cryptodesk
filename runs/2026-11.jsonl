@@ -1243,3 +1243,4 @@
 {"changed": 4, "errors": [], "facts": 171, "group": "news", "missing": 0, "skipped": 0, "started": "2026-11-30T10:13:20Z", "unchanged": 167}
 {"changed": 36, "errors": [], "facts": 36, "group": "market", "missing": 0, "started": "2026-11-30T11:03:28Z", "unchanged": 0}
 {"changed": 0, "errors": [], "facts": 31, "group": "flows", "missing": 0, "started": "2026-11-30T11:10:20Z", "unchanged": 31}
+{"changed": 2, "errors": [], "facts": 171, "group": "news", "missing": 0, "skipped": 0, "started": "2026-11-30T11:13:24Z", "unchanged": 169}
