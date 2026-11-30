@@ -1219,3 +1219,4 @@
 {"changed": 7, "conflicts": 3, "errors": ["stablecoin_supply_usd.defillama: conflict 2026-11-25: stored=282477385151.21 received=282401668604", "stablecoin_supply_usd.defillama: conflict 2026-11-26: stored=282227577069.28 received=282151785919", "stablecoin_supply_usd.defillama: conflict 2026-11-27: stored=281935729916.62 received=281867851495"], "facts": 38, "group": "daily", "missing": 0, "skipped": 3735, "started": "2026-11-30T00:40:27Z", "unchanged": 31}
 {"changed": 36, "errors": [], "facts": 36, "group": "market", "missing": 0, "started": "2026-11-30T01:03:27Z", "unchanged": 0}
 {"changed": 0, "errors": [], "facts": 171, "group": "news", "missing": 0, "skipped": 0, "started": "2026-11-30T01:13:22Z", "unchanged": 171}
+{"changed": 10, "errors": ["coinmetrics: field absent in response"], "facts": 12, "group": "onchain", "missing": 2, "started": "2026-11-30T01:30:19Z", "unchanged": 2}
