@@ -1217,3 +1217,4 @@
 {"changed": 1, "errors": [], "facts": 171, "group": "news", "missing": 0, "skipped": 0, "started": "2026-11-30T00:13:19Z", "unchanged": 170}
 {"changed": 4, "errors": [], "facts": 6, "group": "options", "missing": 0, "started": "2026-11-30T00:22:20Z", "unchanged": 2}
 {"changed": 7, "conflicts": 3, "errors": ["stablecoin_supply_usd.defillama: conflict 2026-11-25: stored=282477385151.21 received=282401668604", "stablecoin_supply_usd.defillama: conflict 2026-11-26: stored=282227577069.28 received=282151785919", "stablecoin_supply_usd.defillama: conflict 2026-11-27: stored=281935729916.62 received=281867851495"], "facts": 38, "group": "daily", "missing": 0, "skipped": 3735, "started": "2026-11-30T00:40:27Z", "unchanged": 31}
+{"changed": 36, "errors": [], "facts": 36, "group": "market", "missing": 0, "started": "2026-11-30T01:03:27Z", "unchanged": 0}
