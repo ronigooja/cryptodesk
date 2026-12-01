@@ -1,42 +1,42 @@
 {
  "defillama.macro.stablecoin_supply_usd": {
   "as_of": null,
-  "checked_at": "2026-11-30T01:30:19Z",
+  "checked_at": "2026-12-01T01:30:27Z",
   "coin": "macro",
-  "fetched_at": "2026-11-30T01:30:19Z",
+  "fetched_at": "2026-12-01T01:30:27Z",
   "id": "defillama.macro.stablecoin_supply_usd",
   "metric": "stablecoin_supply_usd",
   "reason": null,
   "source": "defillama",
   "status": "ok",
   "unit": "USD",
-  "value": 282039442461.2874
+  "value": 281079960956.3934
  },
  "defillama.macro.usdc_supply_usd": {
   "as_of": null,
-  "checked_at": "2026-11-30T01:30:19Z",
+  "checked_at": "2026-12-01T01:30:27Z",
   "coin": "macro",
-  "fetched_at": "2026-11-30T01:30:19Z",
+  "fetched_at": "2026-12-01T01:30:27Z",
   "id": "defillama.macro.usdc_supply_usd",
   "metric": "usdc_supply_usd",
   "reason": null,
   "source": "defillama",
   "status": "ok",
   "unit": "USD",
-  "value": 69368572177.81573
+  "value": 69283526786.07945
  },
  "defillama.macro.usdt_supply_usd": {
   "as_of": null,
-  "checked_at": "2026-11-30T01:30:19Z",
+  "checked_at": "2026-12-01T01:30:27Z",
   "coin": "macro",
-  "fetched_at": "2026-11-30T01:30:19Z",
+  "fetched_at": "2026-12-01T01:30:27Z",
   "id": "defillama.macro.usdt_supply_usd",
   "metric": "usdt_supply_usd",
   "reason": null,
   "source": "defillama",
   "status": "ok",
   "unit": "USD",
-  "value": 173477717630.9377
+  "value": 173111136204.1667
  },
  "fedwatch.macro.fedwatch_probability_20261209b250x275": {
   "as_of": "2026-11-30T22:33:03Z",

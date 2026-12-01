@@ -1,0 +1,3 @@
+{"as_of": null, "coin": "macro", "fetched_at": "2026-12-01T01:30:27Z", "id": "defillama.macro.stablecoin_supply_usd", "metric": "stablecoin_supply_usd", "reason": null, "source": "defillama", "status": "ok", "unit": "USD", "value": 281079960956.3934}
+{"as_of": null, "coin": "macro", "fetched_at": "2026-12-01T01:30:27Z", "id": "defillama.macro.usdt_supply_usd", "metric": "usdt_supply_usd", "reason": null, "source": "defillama", "status": "ok", "unit": "USD", "value": 173111136204.1667}
+{"as_of": null, "coin": "macro", "fetched_at": "2026-12-01T01:30:27Z", "id": "defillama.macro.usdc_supply_usd", "metric": "usdc_supply_usd", "reason": null, "source": "defillama", "status": "ok", "unit": "USD", "value": 69283526786.07945}

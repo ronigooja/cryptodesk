@@ -4,3 +4,4 @@
 {"changed": 10, "conflicts": 3, "errors": ["price_close.coinbase.eth: conflict 2026-11-29: stored=1654.54 received=1654.5", "stablecoin_supply_usd.defillama: conflict 2026-11-26: stored=282227577069.28 received=282151785919", "stablecoin_supply_usd.defillama: conflict 2026-11-27: stored=281935729916.62 received=281867851495"], "facts": 38, "group": "daily", "missing": 0, "skipped": 3738, "started": "2026-12-01T00:40:21Z", "unchanged": 28}
 {"changed": 36, "errors": [], "facts": 36, "group": "market", "missing": 0, "started": "2026-12-01T01:03:30Z", "unchanged": 0}
 {"changed": 1, "errors": [], "facts": 171, "group": "news", "missing": 0, "skipped": 0, "started": "2026-12-01T01:13:22Z", "unchanged": 170}
+{"changed": 9, "errors": ["coinmetrics: field absent in response"], "facts": 12, "group": "onchain", "missing": 2, "started": "2026-12-01T01:30:27Z", "unchanged": 3}
