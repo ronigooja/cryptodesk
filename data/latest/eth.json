@@ -1,22 +1,22 @@
 {
  "binance.eth.change_24h_pct": {
-  "as_of": "2026-12-01T11:03:22Z",
-  "checked_at": "2026-12-01T11:03:19Z",
+  "as_of": "2026-12-01T12:03:26Z",
+  "checked_at": "2026-12-01T12:03:22Z",
   "coin": "eth",
-  "fetched_at": "2026-12-01T11:03:19Z",
+  "fetched_at": "2026-12-01T12:03:22Z",
   "id": "binance.eth.change_24h_pct",
   "metric": "change_24h_pct",
   "reason": null,
   "source": "binance",
   "status": "ok",
   "unit": "percent",
-  "value": 2.797
+  "value": 3.299
  },
  "binance.eth.funding_rate_8h": {
-  "as_of": "2026-12-01T11:03:22Z",
-  "checked_at": "2026-12-01T11:03:19Z",
+  "as_of": "2026-12-01T12:03:26Z",
+  "checked_at": "2026-12-01T12:03:22Z",
   "coin": "eth",
-  "fetched_at": "2026-12-01T11:03:19Z",
+  "fetched_at": "2026-12-01T12:03:22Z",
   "id": "binance.eth.funding_rate_8h",
   "metric": "funding_rate_8h",
   "reason": null,
@@ -26,23 +26,23 @@
   "value": 0.0001
  },
  "binance.eth.high_24h": {
-  "as_of": "2026-12-01T11:03:22Z",
-  "checked_at": "2026-12-01T11:03:19Z",
+  "as_of": "2026-12-01T12:03:26Z",
+  "checked_at": "2026-12-01T12:03:22Z",
   "coin": "eth",
-  "fetched_at": "2026-12-01T11:03:19Z",
+  "fetched_at": "2026-12-01T12:03:22Z",
   "id": "binance.eth.high_24h",
   "metric": "high_24h",
   "reason": null,
   "source": "binance",
   "status": "ok",
   "unit": "USDT",
-  "value": 1716.4
+  "value": 1720.37
  },
  "binance.eth.low_24h": {
-  "as_of": "2026-12-01T11:03:22Z",
-  "checked_at": "2026-12-01T11:03:19Z",
+  "as_of": "2026-12-01T12:03:26Z",
+  "checked_at": "2026-12-01T12:03:22Z",
   "coin": "eth",
-  "fetched_at": "2026-12-01T11:03:19Z",
+  "fetched_at": "2026-12-01T12:03:22Z",
   "id": "binance.eth.low_24h",
   "metric": "low_24h",
   "reason": null,
@@ -52,69 +52,69 @@
   "value": 1618.21
  },
  "binance.eth.open_interest": {
-  "as_of": "2026-12-01T11:03:18Z",
-  "checked_at": "2026-12-01T11:03:19Z",
+  "as_of": "2026-12-01T12:03:23Z",
+  "checked_at": "2026-12-01T12:03:22Z",
   "coin": "eth",
-  "fetched_at": "2026-12-01T11:03:19Z",
+  "fetched_at": "2026-12-01T12:03:22Z",
   "id": "binance.eth.open_interest",
   "metric": "open_interest",
   "reason": null,
   "source": "binance",
   "status": "ok",
   "unit": "ETH",
-  "value": 2570840.246
+  "value": 2566972.969
  },
  "binance.eth.perp_mark_price": {
-  "as_of": "2026-12-01T11:03:22Z",
-  "checked_at": "2026-12-01T11:03:19Z",
+  "as_of": "2026-12-01T12:03:26Z",
+  "checked_at": "2026-12-01T12:03:22Z",
   "coin": "eth",
-  "fetched_at": "2026-12-01T11:03:19Z",
+  "fetched_at": "2026-12-01T12:03:22Z",
   "id": "binance.eth.perp_mark_price",
   "metric": "perp_mark_price",
   "reason": null,
   "source": "binance",
   "status": "ok",
   "unit": "USDT",
-  "value": 1711.34791901
+  "value": 1709.20176022
  },
  "binance.eth.spot_price": {
-  "as_of": "2026-12-01T11:03:22Z",
-  "checked_at": "2026-12-01T11:03:19Z",
+  "as_of": "2026-12-01T12:03:26Z",
+  "checked_at": "2026-12-01T12:03:22Z",
   "coin": "eth",
-  "fetched_at": "2026-12-01T11:03:19Z",
+  "fetched_at": "2026-12-01T12:03:22Z",
   "id": "binance.eth.spot_price",
   "metric": "spot_price",
   "reason": null,
   "source": "binance",
   "status": "ok",
   "unit": "USDT",
-  "value": 1711.8
+  "value": 1709.76
  },
  "binance.eth.top_ls_account_ratio": {
-  "as_of": "2026-12-01T11:00:00Z",
-  "checked_at": "2026-12-01T11:03:19Z",
+  "as_of": "2026-12-01T12:00:00Z",
+  "checked_at": "2026-12-01T12:03:22Z",
   "coin": "eth",
-  "fetched_at": "2026-12-01T11:03:19Z",
+  "fetched_at": "2026-12-01T12:03:22Z",
   "id": "binance.eth.top_ls_account_ratio",
   "metric": "top_ls_account_ratio",
   "reason": null,
   "source": "binance",
   "status": "ok",
   "unit": "ratio",
-  "value": 3.7438
+  "value": 3.562
  },
  "binance.eth.top_ls_position_ratio": {
-  "as_of": "2026-12-01T11:00:00Z",
-  "checked_at": "2026-12-01T11:03:19Z",
+  "as_of": "2026-12-01T12:00:00Z",
+  "checked_at": "2026-12-01T12:03:22Z",
   "coin": "eth",
-  "fetched_at": "2026-12-01T11:03:19Z",
+  "fetched_at": "2026-12-01T12:03:22Z",
   "id": "binance.eth.top_ls_position_ratio",
   "metric": "top_ls_position_ratio",
   "reason": null,
   "source": "binance",
   "status": "ok",
   "unit": "ratio",
-  "value": 1.8645
+  "value": 1.8822
  },
  "cftc.eth.cot_asset_mgr_net": {
   "as_of": "2026-11-24T00:00:00Z",
@@ -195,30 +195,30 @@
   "value": null
  },
  "deribit.eth.dvol": {
-  "as_of": "2026-12-01T11:00:00Z",
-  "checked_at": "2026-12-01T11:03:19Z",
+  "as_of": "2026-12-01T12:00:00Z",
+  "checked_at": "2026-12-01T12:03:22Z",
   "coin": "eth",
-  "fetched_at": "2026-12-01T11:03:19Z",
+  "fetched_at": "2026-12-01T12:03:22Z",
   "id": "deribit.eth.dvol",
   "metric": "dvol",
   "reason": null,
   "source": "deribit",
   "status": "ok",
   "unit": "percent",
-  "value": 59.77
+  "value": 59.95
  },
  "deribit.eth.funding_rate_8h": {
-  "as_of": "2026-12-01T11:03:23Z",
-  "checked_at": "2026-12-01T11:03:19Z",
+  "as_of": "2026-12-01T12:03:28Z",
+  "checked_at": "2026-12-01T12:03:22Z",
   "coin": "eth",
-  "fetched_at": "2026-12-01T11:03:19Z",
+  "fetched_at": "2026-12-01T12:03:22Z",
   "id": "deribit.eth.funding_rate_8h",
   "metric": "funding_rate_8h",
   "reason": null,
   "source": "deribit",
   "status": "ok",
   "unit": "fraction",
-  "value": 1e-06
+  "value": 0.0
  },
  "deribit.eth.oi_call_total": {
   "as_of": null,
@@ -260,17 +260,17 @@
   "value": 2200.0
  },
  "deribit.eth.perp_mark_price": {
-  "as_of": "2026-12-01T11:03:23Z",
-  "checked_at": "2026-12-01T11:03:19Z",
+  "as_of": "2026-12-01T12:03:28Z",
+  "checked_at": "2026-12-01T12:03:22Z",
   "coin": "eth",
-  "fetched_at": "2026-12-01T11:03:19Z",
+  "fetched_at": "2026-12-01T12:03:22Z",
   "id": "deribit.eth.perp_mark_price",
   "metric": "perp_mark_price",
   "reason": null,
   "source": "deribit",
   "status": "ok",
   "unit": "USD",
-  "value": 1710.49
+  "value": 1708.21
  },
  "farside.eth.etf_flow_eth": {
   "as_of": "2026-11-30T00:00:00Z",
@@ -429,36 +429,36 @@
   "value": -130699999.99999999
  },
  "okx.eth.funding_rate_8h": {
-  "as_of": "2026-12-01T11:02:07Z",
-  "checked_at": "2026-12-01T11:03:19Z",
+  "as_of": "2026-12-01T12:03:07Z",
+  "checked_at": "2026-12-01T12:03:22Z",
   "coin": "eth",
-  "fetched_at": "2026-12-01T11:03:19Z",
+  "fetched_at": "2026-12-01T12:03:22Z",
   "id": "okx.eth.funding_rate_8h",
   "metric": "funding_rate_8h",
   "reason": null,
   "source": "okx",
   "status": "ok",
   "unit": "fraction",
-  "value": 6.10379446654e-05
+  "value": 6.67291303726e-05
  },
  "okx.eth.high_24h": {
-  "as_of": "2026-12-01T11:03:22Z",
-  "checked_at": "2026-12-01T11:03:19Z",
+  "as_of": "2026-12-01T12:03:26Z",
+  "checked_at": "2026-12-01T12:03:22Z",
   "coin": "eth",
-  "fetched_at": "2026-12-01T11:03:19Z",
+  "fetched_at": "2026-12-01T12:03:22Z",
   "id": "okx.eth.high_24h",
   "metric": "high_24h",
   "reason": null,
   "source": "okx",
   "status": "ok",
   "unit": "USDT",
-  "value": 1716.81
+  "value": 1720.51
  },
  "okx.eth.low_24h": {
-  "as_of": "2026-12-01T11:03:22Z",
-  "checked_at": "2026-12-01T11:03:19Z",
+  "as_of": "2026-12-01T12:03:26Z",
+  "checked_at": "2026-12-01T12:03:22Z",
   "coin": "eth",
-  "fetched_at": "2026-12-01T11:03:19Z",
+  "fetched_at": "2026-12-01T12:03:22Z",
   "id": "okx.eth.low_24h",
   "metric": "low_24h",
   "reason": null,
@@ -468,42 +468,42 @@
   "value": 1618.21
  },
  "okx.eth.open_interest": {
-  "as_of": "2026-12-01T11:03:23Z",
-  "checked_at": "2026-12-01T11:03:19Z",
+  "as_of": "2026-12-01T12:03:28Z",
+  "checked_at": "2026-12-01T12:03:22Z",
   "coin": "eth",
-  "fetched_at": "2026-12-01T11:03:19Z",
+  "fetched_at": "2026-12-01T12:03:22Z",
   "id": "okx.eth.open_interest",
   "metric": "open_interest",
   "reason": null,
   "source": "okx",
   "status": "ok",
   "unit": "ETH",
-  "value": 738913.3390000024
+  "value": 740939.2290000025
  },
  "okx.eth.open_interest_usd": {
-  "as_of": "2026-12-01T11:03:23Z",
-  "checked_at": "2026-12-01T11:03:19Z",
+  "as_of": "2026-12-01T12:03:28Z",
+  "checked_at": "2026-12-01T12:03:22Z",
   "coin": "eth",
-  "fetched_at": "2026-12-01T11:03:19Z",
+  "fetched_at": "2026-12-01T12:03:22Z",
   "id": "okx.eth.open_interest_usd",
   "metric": "open_interest_usd",
   "reason": null,
   "source": "okx",
   "status": "ok",
   "unit": "USD",
-  "value": 1264812740.633084
+  "value": 1266154001.4766543
  },
  "okx.eth.spot_price": {
-  "as_of": "2026-12-01T11:03:22Z",
-  "checked_at": "2026-12-01T11:03:19Z",
+  "as_of": "2026-12-01T12:03:26Z",
+  "checked_at": "2026-12-01T12:03:22Z",
   "coin": "eth",
-  "fetched_at": "2026-12-01T11:03:19Z",
+  "fetched_at": "2026-12-01T12:03:22Z",
   "id": "okx.eth.spot_price",
   "metric": "spot_price",
   "reason": null,
   "source": "okx",
   "status": "ok",
   "unit": "USDT",
-  "value": 1712.22
+  "value": 1709.62
  }
 }
