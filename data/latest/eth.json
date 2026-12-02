@@ -222,33 +222,33 @@
  },
  "deribit.eth.oi_call_total": {
   "as_of": null,
-  "checked_at": "2026-12-02T00:22:21Z",
+  "checked_at": "2026-12-02T04:22:18Z",
   "coin": "eth",
-  "fetched_at": "2026-12-02T00:22:21Z",
+  "fetched_at": "2026-12-02T04:22:18Z",
   "id": "deribit.eth.oi_call_total",
   "metric": "oi_call_total",
   "reason": null,
   "source": "deribit",
   "status": "ok",
   "unit": "ETH",
-  "value": 1032254.0
+  "value": 1033458.0
  },
  "deribit.eth.oi_put_total": {
   "as_of": null,
-  "checked_at": "2026-12-02T00:22:21Z",
+  "checked_at": "2026-12-02T04:22:18Z",
   "coin": "eth",
-  "fetched_at": "2026-12-02T00:22:21Z",
+  "fetched_at": "2026-12-02T04:22:18Z",
   "id": "deribit.eth.oi_put_total",
   "metric": "oi_put_total",
   "reason": null,
   "source": "deribit",
   "status": "ok",
   "unit": "ETH",
-  "value": 638235.0
+  "value": 636767.0
  },
  "deribit.eth.opt.2026-12-25.max_pain": {
   "as_of": null,
-  "checked_at": "2026-12-02T00:22:21Z",
+  "checked_at": "2026-12-02T04:22:18Z",
   "coin": "eth",
   "fetched_at": "2026-12-01T20:22:18Z",
   "id": "deribit.eth.opt.2026-12-25.max_pain",
