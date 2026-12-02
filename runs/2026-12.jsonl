@@ -57,3 +57,4 @@
 {"changed": 14, "errors": ["fred: not published", "treasury: HTTP 404"], "facts": 16, "group": "macro", "missing": 3, "started": "2026-12-01T22:45:22Z", "unchanged": 2}
 {"changed": 36, "errors": [], "facts": 36, "group": "market", "missing": 0, "started": "2026-12-01T23:03:17Z", "unchanged": 0}
 {"changed": 5, "errors": [], "facts": 173, "group": "news", "missing": 0, "skipped": 0, "started": "2026-12-01T23:13:19Z", "unchanged": 168}
+{"changed": 36, "errors": [], "facts": 36, "group": "market", "missing": 0, "started": "2026-12-02T00:03:17Z", "unchanged": 0}
