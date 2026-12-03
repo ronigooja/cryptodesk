@@ -169,3 +169,4 @@
 {"changed": 2, "errors": [], "facts": 172, "group": "news", "missing": 0, "skipped": 0, "started": "2026-12-03T20:13:26Z", "unchanged": 170}
 {"changed": 4, "errors": [], "facts": 6, "group": "options", "missing": 0, "started": "2026-12-03T20:22:26Z", "unchanged": 2}
 {"changed": 36, "errors": [], "facts": 36, "group": "market", "missing": 0, "started": "2026-12-03T21:03:21Z", "unchanged": 0}
+{"changed": 4, "errors": [], "facts": 172, "group": "news", "missing": 0, "skipped": 0, "started": "2026-12-03T21:13:29Z", "unchanged": 168}
