@@ -145,3 +145,4 @@
 {"changed": 36, "errors": [], "facts": 36, "group": "market", "missing": 0, "started": "2026-12-03T10:03:21Z", "unchanged": 0}
 {"changed": 5, "errors": [], "facts": 172, "group": "news", "missing": 0, "skipped": 0, "started": "2026-12-03T10:13:29Z", "unchanged": 167}
 {"changed": 36, "errors": [], "facts": 36, "group": "market", "missing": 0, "started": "2026-12-03T11:03:18Z", "unchanged": 0}
+{"changed": 25, "errors": [], "facts": 31, "group": "flows", "missing": 0, "started": "2026-12-03T11:10:24Z", "unchanged": 6}
