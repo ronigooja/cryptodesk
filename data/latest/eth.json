@@ -156,34 +156,34 @@
   "value": 24721
  },
  "coinmetrics.eth.active_addresses": {
-  "as_of": "2026-12-01T00:00:00Z",
-  "checked_at": "2026-12-02T01:30:18Z",
+  "as_of": "2026-12-02T00:00:00Z",
+  "checked_at": "2026-12-03T01:30:27Z",
   "coin": "eth",
-  "fetched_at": "2026-12-02T01:30:18Z",
+  "fetched_at": "2026-12-03T01:30:27Z",
   "id": "coinmetrics.eth.active_addresses",
   "metric": "active_addresses",
   "reason": null,
   "source": "coinmetrics",
   "status": "ok",
   "unit": "count",
-  "value": 940245.0
+  "value": 1037629.0
  },
  "coinmetrics.eth.fees_total": {
-  "as_of": "2026-12-01T00:00:00Z",
-  "checked_at": "2026-12-02T01:30:18Z",
+  "as_of": "2026-12-02T00:00:00Z",
+  "checked_at": "2026-12-03T01:30:27Z",
   "coin": "eth",
-  "fetched_at": "2026-12-02T01:30:18Z",
+  "fetched_at": "2026-12-03T01:30:27Z",
   "id": "coinmetrics.eth.fees_total",
   "metric": "fees_total",
   "reason": null,
   "source": "coinmetrics",
   "status": "ok",
   "unit": "ETH",
-  "value": 131.32675953127625
+  "value": 142.52051700449087
  },
  "coinmetrics.eth.mvrv": {
   "as_of": null,
-  "checked_at": "2026-12-02T01:30:18Z",
+  "checked_at": "2026-12-03T01:30:27Z",
   "coin": "eth",
   "fetched_at": "2026-11-18T01:30:18Z",
   "id": "coinmetrics.eth.mvrv",
