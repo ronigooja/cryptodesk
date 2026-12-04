@@ -184,3 +184,4 @@
 {"changed": 8, "errors": ["coinmetrics: field absent in response"], "facts": 12, "group": "onchain", "missing": 2, "started": "2026-12-04T01:30:22Z", "unchanged": 4}
 {"changed": 36, "errors": [], "facts": 36, "group": "market", "missing": 0, "started": "2026-12-04T02:03:20Z", "unchanged": 0}
 {"changed": 0, "errors": [], "facts": 172, "group": "news", "missing": 0, "skipped": 0, "started": "2026-12-04T02:13:29Z", "unchanged": 172}
+{"changed": 36, "errors": [], "facts": 36, "group": "market", "missing": 0, "started": "2026-12-04T03:03:27Z", "unchanged": 0}
