@@ -1,48 +1,48 @@
 {
  "binance.btc.change_24h_pct": {
-  "as_of": "2026-12-06T10:03:22Z",
-  "checked_at": "2026-12-06T10:03:21Z",
+  "as_of": "2026-12-06T11:03:18Z",
+  "checked_at": "2026-12-06T11:03:17Z",
   "coin": "btc",
-  "fetched_at": "2026-12-06T10:03:21Z",
+  "fetched_at": "2026-12-06T11:03:17Z",
   "id": "binance.btc.change_24h_pct",
   "metric": "change_24h_pct",
   "reason": null,
   "source": "binance",
   "status": "ok",
   "unit": "percent",
-  "value": 0.51
+  "value": 2.842
  },
  "binance.btc.funding_rate_8h": {
-  "as_of": "2026-12-06T10:03:23Z",
-  "checked_at": "2026-12-06T10:03:21Z",
+  "as_of": "2026-12-06T11:03:24Z",
+  "checked_at": "2026-12-06T11:03:17Z",
   "coin": "btc",
-  "fetched_at": "2026-12-06T10:03:21Z",
+  "fetched_at": "2026-12-06T11:03:17Z",
   "id": "binance.btc.funding_rate_8h",
   "metric": "funding_rate_8h",
   "reason": null,
   "source": "binance",
   "status": "ok",
   "unit": "fraction",
-  "value": 3.315e-05
+  "value": 3.069e-05
  },
  "binance.btc.high_24h": {
-  "as_of": "2026-12-06T10:03:22Z",
-  "checked_at": "2026-12-06T10:03:21Z",
+  "as_of": "2026-12-06T11:03:18Z",
+  "checked_at": "2026-12-06T11:03:17Z",
   "coin": "btc",
-  "fetched_at": "2026-12-06T10:03:21Z",
+  "fetched_at": "2026-12-06T11:03:17Z",
   "id": "binance.btc.high_24h",
   "metric": "high_24h",
   "reason": null,
   "source": "binance",
   "status": "ok",
   "unit": "USDT",
-  "value": 44997.69
+  "value": 45262.15
  },
  "binance.btc.low_24h": {
-  "as_of": "2026-12-06T10:03:22Z",
-  "checked_at": "2026-12-06T10:03:21Z",
+  "as_of": "2026-12-06T11:03:18Z",
+  "checked_at": "2026-12-06T11:03:17Z",
   "coin": "btc",
-  "fetched_at": "2026-12-06T10:03:21Z",
+  "fetched_at": "2026-12-06T11:03:17Z",
   "id": "binance.btc.low_24h",
   "metric": "low_24h",
   "reason": null,
@@ -52,69 +52,69 @@
   "value": 40832.87
  },
  "binance.btc.open_interest": {
-  "as_of": "2026-12-06T10:03:20Z",
-  "checked_at": "2026-12-06T10:03:21Z",
+  "as_of": "2026-12-06T11:03:18Z",
+  "checked_at": "2026-12-06T11:03:17Z",
   "coin": "btc",
-  "fetched_at": "2026-12-06T10:03:21Z",
+  "fetched_at": "2026-12-06T11:03:17Z",
   "id": "binance.btc.open_interest",
   "metric": "open_interest",
   "reason": null,
   "source": "binance",
   "status": "ok",
   "unit": "BTC",
-  "value": 117662.575
+  "value": 117658.472
  },
  "binance.btc.perp_mark_price": {
-  "as_of": "2026-12-06T10:03:23Z",
-  "checked_at": "2026-12-06T10:03:21Z",
+  "as_of": "2026-12-06T11:03:24Z",
+  "checked_at": "2026-12-06T11:03:17Z",
   "coin": "btc",
-  "fetched_at": "2026-12-06T10:03:21Z",
+  "fetched_at": "2026-12-06T11:03:17Z",
   "id": "binance.btc.perp_mark_price",
   "metric": "perp_mark_price",
   "reason": null,
   "source": "binance",
   "status": "ok",
   "unit": "USDT",
-  "value": 44826.32971739
+  "value": 45198.7
  },
  "binance.btc.spot_price": {
-  "as_of": "2026-12-06T10:03:22Z",
-  "checked_at": "2026-12-06T10:03:21Z",
+  "as_of": "2026-12-06T11:03:18Z",
+  "checked_at": "2026-12-06T11:03:17Z",
   "coin": "btc",
-  "fetched_at": "2026-12-06T10:03:21Z",
+  "fetched_at": "2026-12-06T11:03:17Z",
   "id": "binance.btc.spot_price",
   "metric": "spot_price",
   "reason": null,
   "source": "binance",
   "status": "ok",
   "unit": "USDT",
-  "value": 44839.41
+  "value": 45253.94
  },
  "binance.btc.top_ls_account_ratio": {
-  "as_of": "2026-12-06T10:00:00Z",
-  "checked_at": "2026-12-06T10:03:21Z",
+  "as_of": "2026-12-06T11:00:00Z",
+  "checked_at": "2026-12-06T11:03:17Z",
   "coin": "btc",
-  "fetched_at": "2026-12-06T10:03:21Z",
+  "fetched_at": "2026-12-06T11:03:17Z",
   "id": "binance.btc.top_ls_account_ratio",
   "metric": "top_ls_account_ratio",
   "reason": null,
   "source": "binance",
   "status": "ok",
   "unit": "ratio",
-  "value": 3.3725
+  "value": 3.1408
  },
  "binance.btc.top_ls_position_ratio": {
-  "as_of": "2026-12-06T10:00:00Z",
-  "checked_at": "2026-12-06T10:03:21Z",
+  "as_of": "2026-12-06T11:00:00Z",
+  "checked_at": "2026-12-06T11:03:17Z",
   "coin": "btc",
-  "fetched_at": "2026-12-06T10:03:21Z",
+  "fetched_at": "2026-12-06T11:03:17Z",
   "id": "binance.btc.top_ls_position_ratio",
   "metric": "top_ls_position_ratio",
   "reason": null,
   "source": "binance",
   "status": "ok",
   "unit": "ratio",
-  "value": 2.1505
+  "value": 2.0987
  },
  "cftc.btc.cot_asset_mgr_net": {
   "as_of": "2026-12-01T00:00:00Z",
@@ -195,30 +195,30 @@
   "value": null
  },
  "deribit.btc.dvol": {
-  "as_of": "2026-12-06T10:00:00Z",
-  "checked_at": "2026-12-06T10:03:21Z",
+  "as_of": "2026-12-06T11:00:00Z",
+  "checked_at": "2026-12-06T11:03:17Z",
   "coin": "btc",
-  "fetched_at": "2026-12-06T10:03:21Z",
+  "fetched_at": "2026-12-06T11:03:17Z",
   "id": "deribit.btc.dvol",
   "metric": "dvol",
   "reason": null,
   "source": "deribit",
   "status": "ok",
   "unit": "percent",
-  "value": 90.94
+  "value": 89.02
  },
  "deribit.btc.funding_rate_8h": {
-  "as_of": "2026-12-06T10:03:25Z",
-  "checked_at": "2026-12-06T10:03:21Z",
+  "as_of": "2026-12-06T11:03:26Z",
+  "checked_at": "2026-12-06T11:03:17Z",
   "coin": "btc",
-  "fetched_at": "2026-12-06T10:03:21Z",
+  "fetched_at": "2026-12-06T11:03:17Z",
   "id": "deribit.btc.funding_rate_8h",
   "metric": "funding_rate_8h",
   "reason": null,
   "source": "deribit",
   "status": "ok",
   "unit": "fraction",
-  "value": -0.00015418
+  "value": -0.00013217
  },
  "deribit.btc.oi_call_total": {
   "as_of": null,
@@ -260,17 +260,17 @@
   "value": 65000.0
  },
  "deribit.btc.perp_mark_price": {
-  "as_of": "2026-12-06T10:03:25Z",
-  "checked_at": "2026-12-06T10:03:21Z",
+  "as_of": "2026-12-06T11:03:26Z",
+  "checked_at": "2026-12-06T11:03:17Z",
   "coin": "btc",
-  "fetched_at": "2026-12-06T10:03:21Z",
+  "fetched_at": "2026-12-06T11:03:17Z",
   "id": "deribit.btc.perp_mark_price",
   "metric": "perp_mark_price",
   "reason": null,
   "source": "deribit",
   "status": "ok",
   "unit": "USD",
-  "value": 44777.79
+  "value": 45166.66
  },
  "farside.btc.etf_flow_arkb": {
   "as_of": "2026-12-04T00:00:00Z",
@@ -481,36 +481,36 @@
   "value": 9.686706106472378e+20
  },
  "okx.btc.funding_rate_8h": {
-  "as_of": "2026-12-06T10:03:08Z",
-  "checked_at": "2026-12-06T10:03:21Z",
+  "as_of": "2026-12-06T11:03:05Z",
+  "checked_at": "2026-12-06T11:03:17Z",
   "coin": "btc",
-  "fetched_at": "2026-12-06T10:03:21Z",
+  "fetched_at": "2026-12-06T11:03:17Z",
   "id": "okx.btc.funding_rate_8h",
   "metric": "funding_rate_8h",
   "reason": null,
   "source": "okx",
   "status": "ok",
   "unit": "fraction",
-  "value": -2.04505911211e-05
+  "value": -6.25693020412e-05
  },
  "okx.btc.high_24h": {
-  "as_of": "2026-12-06T10:03:24Z",
-  "checked_at": "2026-12-06T10:03:21Z",
+  "as_of": "2026-12-06T11:03:25Z",
+  "checked_at": "2026-12-06T11:03:17Z",
   "coin": "btc",
-  "fetched_at": "2026-12-06T10:03:21Z",
+  "fetched_at": "2026-12-06T11:03:17Z",
   "id": "okx.btc.high_24h",
   "metric": "high_24h",
   "reason": null,
   "source": "okx",
   "status": "ok",
   "unit": "USDT",
-  "value": 44999.0
+  "value": 45256.7
  },
  "okx.btc.low_24h": {
-  "as_of": "2026-12-06T10:03:24Z",
-  "checked_at": "2026-12-06T10:03:21Z",
+  "as_of": "2026-12-06T11:03:25Z",
+  "checked_at": "2026-12-06T11:03:17Z",
   "coin": "btc",
-  "fetched_at": "2026-12-06T10:03:21Z",
+  "fetched_at": "2026-12-06T11:03:17Z",
   "id": "okx.btc.low_24h",
   "metric": "low_24h",
   "reason": null,
@@ -520,42 +520,42 @@
   "value": 40787.1
  },
  "okx.btc.open_interest": {
-  "as_of": "2026-12-06T10:03:25Z",
-  "checked_at": "2026-12-06T10:03:21Z",
+  "as_of": "2026-12-06T11:03:25Z",
+  "checked_at": "2026-12-06T11:03:17Z",
   "coin": "btc",
-  "fetched_at": "2026-12-06T10:03:21Z",
+  "fetched_at": "2026-12-06T11:03:17Z",
   "id": "okx.btc.open_interest",
   "metric": "open_interest",
   "reason": null,
   "source": "okx",
   "status": "ok",
   "unit": "BTC",
-  "value": 32711.892500000075
+  "value": 32659.13260000009
  },
  "okx.btc.open_interest_usd": {
-  "as_of": "2026-12-06T10:03:25Z",
-  "checked_at": "2026-12-06T10:03:21Z",
+  "as_of": "2026-12-06T11:03:25Z",
+  "checked_at": "2026-12-06T11:03:17Z",
   "coin": "btc",
-  "fetched_at": "2026-12-06T10:03:21Z",
+  "fetched_at": "2026-12-06T11:03:17Z",
   "id": "okx.btc.open_interest_usd",
   "metric": "open_interest_usd",
   "reason": null,
   "source": "okx",
   "status": "ok",
   "unit": "USD",
-  "value": 1466199360.8780034
+  "value": 1473148962.361684
  },
  "okx.btc.spot_price": {
-  "as_of": "2026-12-06T10:03:24Z",
-  "checked_at": "2026-12-06T10:03:21Z",
+  "as_of": "2026-12-06T11:03:25Z",
+  "checked_at": "2026-12-06T11:03:17Z",
   "coin": "btc",
-  "fetched_at": "2026-12-06T10:03:21Z",
+  "fetched_at": "2026-12-06T11:03:17Z",
   "id": "okx.btc.spot_price",
   "metric": "spot_price",
   "reason": null,
   "source": "okx",
   "status": "ok",
   "unit": "USDT",
-  "value": 44837.2
+  "value": 45204.8
  }
 }
