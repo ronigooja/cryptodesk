@@ -315,3 +315,4 @@
 {"changed": 4, "errors": [], "facts": 6, "group": "options", "missing": 0, "started": "2026-12-06T07:30:21Z", "unchanged": 2}
 {"changed": 36, "errors": [], "facts": 36, "group": "market", "missing": 0, "started": "2026-12-06T08:03:25Z", "unchanged": 0}
 {"changed": 1, "errors": ["coindesk: HTTP 429", "decrypt: Timeout"], "facts": 110, "group": "news", "missing": 2, "skipped": 0, "started": "2026-12-06T08:13:18Z", "unchanged": 109}
+{"changed": 4, "errors": [], "facts": 6, "group": "options", "missing": 0, "started": "2026-12-06T08:22:20Z", "unchanged": 2}
