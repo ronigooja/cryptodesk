@@ -407,3 +407,4 @@
 {"changed": 36, "errors": [], "facts": 36, "group": "market", "missing": 0, "started": "2026-12-07T22:03:27Z", "unchanged": 0}
 {"changed": 3, "errors": ["coindesk: HTTP 429", "fed_press: HTTP 404"], "facts": 125, "group": "news", "missing": 2, "skipped": 0, "started": "2026-12-07T22:13:21Z", "unchanged": 122}
 {"changed": 14, "errors": ["fred: not published"], "facts": 16, "group": "macro", "missing": 1, "started": "2026-12-07T22:45:19Z", "unchanged": 2}
+{"changed": 36, "errors": [], "facts": 36, "group": "market", "missing": 0, "started": "2026-12-07T23:03:29Z", "unchanged": 0}
