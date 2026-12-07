@@ -353,3 +353,4 @@
 {"changed": 36, "errors": [], "facts": 36, "group": "market", "missing": 0, "started": "2026-12-07T00:03:27Z", "unchanged": 0}
 {"changed": 2, "errors": ["coindesk: HTTP 429"], "facts": 147, "group": "news", "missing": 1, "skipped": 0, "started": "2026-12-07T00:13:14Z", "unchanged": 145}
 {"changed": 4, "errors": [], "facts": 6, "group": "options", "missing": 0, "started": "2026-12-07T00:22:19Z", "unchanged": 2}
+{"changed": 7, "conflicts": 1, "errors": ["stablecoin_supply_usd.defillama: conflict 2026-12-03: stored=280289174161.3 received=280288920658"], "facts": 39, "group": "daily", "missing": 0, "skipped": 3750, "started": "2026-12-07T00:40:21Z", "unchanged": 32}
