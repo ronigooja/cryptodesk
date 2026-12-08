@@ -450,3 +450,4 @@
 {"changed": 36, "errors": [], "facts": 36, "group": "market", "missing": 0, "started": "2026-12-08T15:03:21Z", "unchanged": 0}
 {"changed": 3, "errors": ["coindesk: HTTP 429"], "facts": 146, "group": "news", "missing": 1, "skipped": 0, "started": "2026-12-08T15:13:20Z", "unchanged": 143}
 {"changed": 36, "errors": [], "facts": 36, "group": "market", "missing": 0, "started": "2026-12-08T16:03:18Z", "unchanged": 0}
+{"changed": 3, "errors": ["coindesk: HTTP 429", "decrypt: Timeout"], "facts": 110, "group": "news", "missing": 2, "skipped": 0, "started": "2026-12-08T16:13:19Z", "unchanged": 107}
