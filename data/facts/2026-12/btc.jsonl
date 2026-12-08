@@ -3373,3 +3373,5 @@
 {"as_of": "2026-12-08T07:03:23Z", "coin": "btc", "fetched_at": "2026-12-08T07:03:19Z", "id": "deribit.btc.perp_mark_price", "metric": "perp_mark_price", "reason": null, "source": "deribit", "status": "ok", "unit": "USD", "value": 47607.87}
 {"as_of": "2026-12-08T07:03:23Z", "coin": "btc", "fetched_at": "2026-12-08T07:03:19Z", "id": "deribit.btc.funding_rate_8h", "metric": "funding_rate_8h", "reason": null, "source": "deribit", "status": "ok", "unit": "fraction", "value": -2.058e-05}
 {"as_of": "2026-12-08T07:00:00Z", "coin": "btc", "fetched_at": "2026-12-08T07:03:19Z", "id": "deribit.btc.dvol", "metric": "dvol", "reason": null, "source": "deribit", "status": "ok", "unit": "percent", "value": 76.7}
+{"as_of": null, "coin": "btc", "fetched_at": "2026-12-08T07:30:25Z", "id": "deribit.btc.oi_call_total", "metric": "oi_call_total", "reason": null, "source": "deribit", "status": "ok", "unit": "BTC", "value": 266690.5}
+{"as_of": null, "coin": "btc", "fetched_at": "2026-12-08T07:30:25Z", "id": "deribit.btc.oi_put_total", "metric": "oi_put_total", "reason": null, "source": "deribit", "status": "ok", "unit": "BTC", "value": 206537.6}
