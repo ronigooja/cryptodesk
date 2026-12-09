@@ -503,3 +503,4 @@
 {"changed": 1, "errors": ["coindesk: HTTP 429", "fed_press: HTTP 404"], "facts": 128, "group": "news", "missing": 2, "skipped": 0, "started": "2026-12-09T12:13:22Z", "unchanged": 127}
 {"changed": 5, "errors": [], "facts": 6, "group": "options", "missing": 0, "started": "2026-12-09T12:22:25Z", "unchanged": 1}
 {"changed": 36, "errors": [], "facts": 36, "group": "market", "missing": 0, "started": "2026-12-09T13:03:20Z", "unchanged": 0}
+{"changed": 2, "errors": ["coindesk: HTTP 429"], "facts": 148, "group": "news", "missing": 1, "skipped": 0, "started": "2026-12-09T13:13:21Z", "unchanged": 146}
