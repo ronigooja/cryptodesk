@@ -183,7 +183,7 @@
  },
  "fedwatch.macro.fedwatch_probability_20270127b125x150": {
   "as_of": null,
-  "checked_at": "2026-12-09T22:45:23Z",
+  "checked_at": "2026-12-10T22:45:25Z",
   "coin": "macro",
   "fetched_at": "2026-12-09T22:45:23Z",
   "id": "fedwatch.macro.fedwatch_probability_20270127b125x150",
@@ -196,7 +196,7 @@
  },
  "fedwatch.macro.fedwatch_probability_20270127b150x175": {
   "as_of": null,
-  "checked_at": "2026-12-09T22:45:23Z",
+  "checked_at": "2026-12-10T22:45:25Z",
   "coin": "macro",
   "fetched_at": "2026-12-09T22:45:23Z",
   "id": "fedwatch.macro.fedwatch_probability_20270127b150x175",
@@ -209,7 +209,7 @@
  },
  "fedwatch.macro.fedwatch_probability_20270127b175x200": {
   "as_of": null,
-  "checked_at": "2026-12-09T22:45:23Z",
+  "checked_at": "2026-12-10T22:45:25Z",
   "coin": "macro",
   "fetched_at": "2026-12-09T22:45:23Z",
   "id": "fedwatch.macro.fedwatch_probability_20270127b175x200",
@@ -222,7 +222,7 @@
  },
  "fedwatch.macro.fedwatch_probability_20270127b200x225": {
   "as_of": null,
-  "checked_at": "2026-12-09T22:45:23Z",
+  "checked_at": "2026-12-10T22:45:25Z",
   "coin": "macro",
   "fetched_at": "2026-12-09T22:45:23Z",
   "id": "fedwatch.macro.fedwatch_probability_20270127b200x225",
@@ -235,7 +235,7 @@
  },
  "fedwatch.macro.fedwatch_probability_20270127b225x250": {
   "as_of": null,
-  "checked_at": "2026-12-09T22:45:23Z",
+  "checked_at": "2026-12-10T22:45:25Z",
   "coin": "macro",
   "fetched_at": "2026-12-09T22:45:23Z",
   "id": "fedwatch.macro.fedwatch_probability_20270127b225x250",
@@ -248,7 +248,7 @@
  },
  "fedwatch.macro.fedwatch_probability_20270127b250x275": {
   "as_of": null,
-  "checked_at": "2026-12-09T22:45:23Z",
+  "checked_at": "2026-12-10T22:45:25Z",
   "coin": "macro",
   "fetched_at": "2026-12-09T22:45:23Z",
   "id": "fedwatch.macro.fedwatch_probability_20270127b250x275",
@@ -260,10 +260,10 @@
   "value": null
  },
  "fedwatch.macro.fedwatch_probability_20270127b275x300": {
-  "as_of": "2026-12-09T22:31:00Z",
-  "checked_at": "2026-12-09T22:45:23Z",
+  "as_of": "2026-12-10T22:31:49Z",
+  "checked_at": "2026-12-10T22:45:25Z",
   "coin": "macro",
-  "fetched_at": "2026-12-09T22:45:23Z",
+  "fetched_at": "2026-12-10T22:45:25Z",
   "id": "fedwatch.macro.fedwatch_probability_20270127b275x300",
   "metric": "fedwatch_probability_20270127b275x300",
   "reason": null,
@@ -273,10 +273,10 @@
   "value": 0.0
  },
  "fedwatch.macro.fedwatch_probability_20270127b300x325": {
-  "as_of": "2026-12-09T22:31:00Z",
-  "checked_at": "2026-12-09T22:45:23Z",
+  "as_of": "2026-12-10T22:31:49Z",
+  "checked_at": "2026-12-10T22:45:25Z",
   "coin": "macro",
-  "fetched_at": "2026-12-09T22:45:23Z",
+  "fetched_at": "2026-12-10T22:45:25Z",
   "id": "fedwatch.macro.fedwatch_probability_20270127b300x325",
   "metric": "fedwatch_probability_20270127b300x325",
   "reason": null,
@@ -286,10 +286,10 @@
   "value": 0.0
  },
  "fedwatch.macro.fedwatch_probability_20270127b325x350": {
-  "as_of": "2026-12-09T22:31:00Z",
-  "checked_at": "2026-12-09T22:45:23Z",
+  "as_of": "2026-12-10T22:31:49Z",
+  "checked_at": "2026-12-10T22:45:25Z",
   "coin": "macro",
-  "fetched_at": "2026-12-09T22:45:23Z",
+  "fetched_at": "2026-12-10T22:45:25Z",
   "id": "fedwatch.macro.fedwatch_probability_20270127b325x350",
   "metric": "fedwatch_probability_20270127b325x350",
   "reason": null,
@@ -299,10 +299,10 @@
   "value": 0.0
  },
  "fedwatch.macro.fedwatch_probability_20270127b350x375": {
-  "as_of": "2026-12-09T22:31:00Z",
-  "checked_at": "2026-12-09T22:45:23Z",
+  "as_of": "2026-12-10T22:31:49Z",
+  "checked_at": "2026-12-10T22:45:25Z",
   "coin": "macro",
-  "fetched_at": "2026-12-09T22:45:23Z",
+  "fetched_at": "2026-12-10T22:45:25Z",
   "id": "fedwatch.macro.fedwatch_probability_20270127b350x375",
   "metric": "fedwatch_probability_20270127b350x375",
   "reason": null,
@@ -312,10 +312,10 @@
   "value": 0.0
  },
  "fedwatch.macro.fedwatch_probability_20270127b375x400": {
-  "as_of": "2026-12-09T22:31:00Z",
-  "checked_at": "2026-12-09T22:45:23Z",
+  "as_of": "2026-12-10T22:31:49Z",
+  "checked_at": "2026-12-10T22:45:25Z",
   "coin": "macro",
-  "fetched_at": "2026-12-09T22:45:23Z",
+  "fetched_at": "2026-12-10T22:45:25Z",
   "id": "fedwatch.macro.fedwatch_probability_20270127b375x400",
   "metric": "fedwatch_probability_20270127b375x400",
   "reason": null,
@@ -325,36 +325,36 @@
   "value": 0.0
  },
  "fedwatch.macro.fedwatch_probability_20270127b400x425": {
-  "as_of": "2026-12-09T22:31:00Z",
-  "checked_at": "2026-12-09T22:45:23Z",
+  "as_of": "2026-12-10T22:31:49Z",
+  "checked_at": "2026-12-10T22:45:25Z",
   "coin": "macro",
-  "fetched_at": "2026-12-09T22:45:23Z",
+  "fetched_at": "2026-12-10T22:45:25Z",
   "id": "fedwatch.macro.fedwatch_probability_20270127b400x425",
   "metric": "fedwatch_probability_20270127b400x425",
   "reason": null,
   "source": "fedwatch",
   "status": "ok",
   "unit": "percent",
-  "value": 26.5
+  "value": 28.8
  },
  "fedwatch.macro.fedwatch_probability_20270127b425x450": {
-  "as_of": "2026-12-09T22:31:00Z",
-  "checked_at": "2026-12-09T22:45:23Z",
+  "as_of": "2026-12-10T22:31:49Z",
+  "checked_at": "2026-12-10T22:45:25Z",
   "coin": "macro",
-  "fetched_at": "2026-12-09T22:45:23Z",
+  "fetched_at": "2026-12-10T22:45:25Z",
   "id": "fedwatch.macro.fedwatch_probability_20270127b425x450",
   "metric": "fedwatch_probability_20270127b425x450",
   "reason": null,
   "source": "fedwatch",
   "status": "ok",
   "unit": "percent",
-  "value": 73.5
+  "value": 71.2
  },
  "fedwatch.macro.fedwatch_probability_20270127b450x475": {
-  "as_of": "2026-12-09T22:31:00Z",
-  "checked_at": "2026-12-09T22:45:23Z",
+  "as_of": "2026-12-10T22:31:49Z",
+  "checked_at": "2026-12-10T22:45:25Z",
   "coin": "macro",
-  "fetched_at": "2026-12-09T22:45:23Z",
+  "fetched_at": "2026-12-10T22:45:25Z",
   "id": "fedwatch.macro.fedwatch_probability_20270127b450x475",
   "metric": "fedwatch_probability_20270127b450x475",
   "reason": null,
@@ -364,10 +364,10 @@
   "value": 0.0
  },
  "fedwatch.macro.fedwatch_probability_20270127b475x500": {
-  "as_of": "2026-12-09T22:31:00Z",
-  "checked_at": "2026-12-09T22:45:23Z",
+  "as_of": "2026-12-10T22:31:49Z",
+  "checked_at": "2026-12-10T22:45:25Z",
   "coin": "macro",
-  "fetched_at": "2026-12-09T22:45:23Z",
+  "fetched_at": "2026-12-10T22:45:25Z",
   "id": "fedwatch.macro.fedwatch_probability_20270127b475x500",
   "metric": "fedwatch_probability_20270127b475x500",
   "reason": null,
@@ -377,10 +377,10 @@
   "value": 0.0
  },
  "fedwatch.macro.fedwatch_probability_20270127b500x525": {
-  "as_of": "2026-12-09T22:31:00Z",
-  "checked_at": "2026-12-09T22:45:23Z",
+  "as_of": "2026-12-10T22:31:49Z",
+  "checked_at": "2026-12-10T22:45:25Z",
   "coin": "macro",
-  "fetched_at": "2026-12-09T22:45:23Z",
+  "fetched_at": "2026-12-10T22:45:25Z",
   "id": "fedwatch.macro.fedwatch_probability_20270127b500x525",
   "metric": "fedwatch_probability_20270127b500x525",
   "reason": null,
@@ -390,10 +390,10 @@
   "value": 0.0
  },
  "fedwatch.macro.fedwatch_probability_20270127b525x550": {
-  "as_of": "2026-12-09T22:31:00Z",
-  "checked_at": "2026-12-09T22:45:23Z",
+  "as_of": "2026-12-10T22:31:49Z",
+  "checked_at": "2026-12-10T22:45:25Z",
   "coin": "macro",
-  "fetched_at": "2026-12-09T22:45:23Z",
+  "fetched_at": "2026-12-10T22:45:25Z",
   "id": "fedwatch.macro.fedwatch_probability_20270127b525x550",
   "metric": "fedwatch_probability_20270127b525x550",
   "reason": null,
@@ -404,7 +404,7 @@
  },
  "fedwatch.macro.fedwatch_probability_20270127b550x575": {
   "as_of": null,
-  "checked_at": "2026-12-09T22:45:23Z",
+  "checked_at": "2026-12-10T22:45:25Z",
   "coin": "macro",
   "fetched_at": "2026-12-09T22:45:23Z",
   "id": "fedwatch.macro.fedwatch_probability_20270127b550x575",
@@ -417,7 +417,7 @@
  },
  "fedwatch.macro.fedwatch_probability_20270127b575x600": {
   "as_of": null,
-  "checked_at": "2026-12-09T22:45:23Z",
+  "checked_at": "2026-12-10T22:45:25Z",
   "coin": "macro",
   "fetched_at": "2026-12-09T22:45:23Z",
   "id": "fedwatch.macro.fedwatch_probability_20270127b575x600",
@@ -430,7 +430,7 @@
  },
  "fedwatch.macro.fedwatch_probability_20270127b600x625": {
   "as_of": null,
-  "checked_at": "2026-12-09T22:45:23Z",
+  "checked_at": "2026-12-10T22:45:25Z",
   "coin": "macro",
   "fetched_at": "2026-12-09T22:45:23Z",
   "id": "fedwatch.macro.fedwatch_probability_20270127b600x625",
@@ -443,7 +443,7 @@
  },
  "fedwatch.macro.fedwatch_probability_20270127b625x650": {
   "as_of": null,
-  "checked_at": "2026-12-09T22:45:23Z",
+  "checked_at": "2026-12-10T22:45:25Z",
   "coin": "macro",
   "fetched_at": "2026-12-09T22:45:23Z",
   "id": "fedwatch.macro.fedwatch_probability_20270127b625x650",
@@ -455,36 +455,36 @@
   "value": null
  },
  "fred.macro.cpi_index": {
-  "as_of": "2026-10-01T00:00:00Z",
-  "checked_at": "2026-12-09T22:45:23Z",
+  "as_of": "2026-11-01T00:00:00Z",
+  "checked_at": "2026-12-10T22:45:25Z",
   "coin": "macro",
-  "fetched_at": "2026-11-19T11:26:20Z",
+  "fetched_at": "2026-12-10T22:45:25Z",
   "id": "fred.macro.cpi_index",
   "metric": "cpi_index",
   "reason": null,
   "source": "fred",
   "status": "ok",
   "unit": "index",
-  "value": 337.511
+  "value": 336.04
  },
  "fred.macro.cpi_yoy_pct": {
-  "as_of": null,
-  "checked_at": "2026-12-09T22:45:23Z",
+  "as_of": "2026-11-01T00:00:00Z",
+  "checked_at": "2026-12-10T22:45:25Z",
   "coin": "macro",
-  "fetched_at": "2026-11-19T11:26:20Z",
+  "fetched_at": "2026-12-10T22:45:25Z",
   "id": "fred.macro.cpi_yoy_pct",
   "metric": "cpi_yoy_pct",
-  "reason": "not published",
+  "reason": null,
   "source": "fred",
-  "status": "missing",
+  "status": "ok",
   "unit": "percent",
-  "value": null
+  "value": 3.677
  },
  "nyfed.macro.fed_funds_effective": {
-  "as_of": "2026-12-08T00:00:00Z",
-  "checked_at": "2026-12-09T22:45:23Z",
+  "as_of": "2026-12-09T00:00:00Z",
+  "checked_at": "2026-12-10T22:45:25Z",
   "coin": "macro",
-  "fetched_at": "2026-12-09T22:45:23Z",
+  "fetched_at": "2026-12-10T22:45:25Z",
   "id": "nyfed.macro.fed_funds_effective",
   "metric": "fed_funds_effective",
   "reason": null,
@@ -494,23 +494,23 @@
   "value": 3.89
  },
  "treasury.macro.us10y_yield": {
-  "as_of": "2026-12-09T00:00:00Z",
-  "checked_at": "2026-12-09T22:45:23Z",
+  "as_of": "2026-12-10T00:00:00Z",
+  "checked_at": "2026-12-10T22:45:25Z",
   "coin": "macro",
-  "fetched_at": "2026-12-09T22:45:23Z",
+  "fetched_at": "2026-12-10T22:45:25Z",
   "id": "treasury.macro.us10y_yield",
   "metric": "us10y_yield",
   "reason": null,
   "source": "treasury",
   "status": "ok",
   "unit": "percent",
-  "value": 4.92
+  "value": 4.93
  },
  "treasury.macro.us2y_yield": {
-  "as_of": "2026-12-09T00:00:00Z",
-  "checked_at": "2026-12-09T22:45:23Z",
+  "as_of": "2026-12-10T00:00:00Z",
+  "checked_at": "2026-12-10T22:45:25Z",
   "coin": "macro",
-  "fetched_at": "2026-12-09T22:45:23Z",
+  "fetched_at": "2026-12-10T22:45:25Z",
   "id": "treasury.macro.us2y_yield",
   "metric": "us2y_yield",
   "reason": null,
