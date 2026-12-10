@@ -533,3 +533,4 @@
 {"changed": 10, "conflicts": 0, "errors": [], "facts": 41, "group": "daily", "missing": 0, "skipped": 3759, "started": "2026-12-10T00:40:22Z", "unchanged": 31}
 {"changed": 36, "errors": [], "facts": 36, "group": "market", "missing": 0, "started": "2026-12-10T01:03:25Z", "unchanged": 0}
 {"changed": 1, "errors": ["coindesk: HTTP 429"], "facts": 147, "group": "news", "missing": 1, "skipped": 0, "started": "2026-12-10T01:13:15Z", "unchanged": 146}
+{"changed": 10, "errors": ["coinmetrics: field absent in response"], "facts": 12, "group": "onchain", "missing": 2, "started": "2026-12-10T01:30:21Z", "unchanged": 2}
