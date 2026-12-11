@@ -643,3 +643,4 @@
 {"changed": 3, "errors": ["coindesk: HTTP 429", "decrypt: Timeout"], "facts": 110, "group": "news", "missing": 2, "skipped": 0, "started": "2026-12-11T22:13:21Z", "unchanged": 107}
 {"changed": 14, "errors": ["fedwatch: field absent in response"], "facts": 26, "group": "macro", "missing": 10, "started": "2026-12-11T22:45:23Z", "unchanged": 12}
 {"changed": 36, "errors": [], "facts": 36, "group": "market", "missing": 0, "started": "2026-12-11T23:03:29Z", "unchanged": 0}
+{"changed": 0, "errors": ["coindesk: HTTP 429"], "facts": 147, "group": "news", "missing": 1, "skipped": 0, "started": "2026-12-11T23:13:23Z", "unchanged": 147}
