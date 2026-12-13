@@ -156,43 +156,43 @@
   "value": 18973
  },
  "coinmetrics.btc.active_addresses": {
-  "as_of": "2026-12-10T00:00:00Z",
-  "checked_at": "2026-12-12T01:30:20Z",
+  "as_of": "2026-12-12T00:00:00Z",
+  "checked_at": "2026-12-13T01:30:24Z",
   "coin": "btc",
-  "fetched_at": "2026-12-12T01:30:20Z",
+  "fetched_at": "2026-12-13T01:30:24Z",
   "id": "coinmetrics.btc.active_addresses",
   "metric": "active_addresses",
   "reason": null,
   "source": "coinmetrics",
   "status": "ok",
   "unit": "count",
-  "value": 664662.0
+  "value": 608174.0
  },
  "coinmetrics.btc.fees_total": {
-  "as_of": "2026-12-10T00:00:00Z",
-  "checked_at": "2026-12-12T01:30:20Z",
+  "as_of": "2026-12-12T00:00:00Z",
+  "checked_at": "2026-12-13T01:30:24Z",
   "coin": "btc",
-  "fetched_at": "2026-12-12T01:30:20Z",
+  "fetched_at": "2026-12-13T01:30:24Z",
   "id": "coinmetrics.btc.fees_total",
   "metric": "fees_total",
   "reason": null,
   "source": "coinmetrics",
   "status": "ok",
   "unit": "BTC",
-  "value": 3.00101982
+  "value": 2.62397829
  },
  "coinmetrics.btc.mvrv": {
-  "as_of": "2026-12-10T00:00:00Z",
-  "checked_at": "2026-12-12T01:30:20Z",
+  "as_of": null,
+  "checked_at": "2026-12-13T01:30:24Z",
   "coin": "btc",
-  "fetched_at": "2026-12-12T01:30:20Z",
+  "fetched_at": "2026-12-13T01:30:24Z",
   "id": "coinmetrics.btc.mvrv",
   "metric": "mvrv",
-  "reason": null,
+  "reason": "field absent in response",
   "source": "coinmetrics",
-  "status": "ok",
+  "status": "missing",
   "unit": "ratio",
-  "value": 0.9161951397485064
+  "value": null
  },
  "deribit.btc.dvol": {
   "as_of": "2026-12-13T01:00:00Z",
@@ -443,42 +443,42 @@
  },
  "mempool.btc.difficulty": {
   "as_of": null,
-  "checked_at": "2026-12-12T01:30:20Z",
+  "checked_at": "2026-12-13T01:30:24Z",
   "coin": "btc",
-  "fetched_at": "2026-11-28T01:30:38Z",
+  "fetched_at": "2026-12-13T01:30:24Z",
   "id": "mempool.btc.difficulty",
   "metric": "difficulty",
   "reason": null,
   "source": "mempool",
   "status": "ok",
   "unit": "number",
-  "value": 145088938867954.3
+  "value": 134676186573113.9
  },
  "mempool.btc.fee_fastest": {
   "as_of": null,
-  "checked_at": "2026-12-12T01:30:20Z",
+  "checked_at": "2026-12-13T01:30:24Z",
   "coin": "btc",
-  "fetched_at": "2026-12-12T01:30:20Z",
+  "fetched_at": "2026-12-13T01:30:24Z",
   "id": "mempool.btc.fee_fastest",
   "metric": "fee_fastest",
   "reason": null,
   "source": "mempool",
   "status": "ok",
   "unit": "sat/vB",
-  "value": 4.0
+  "value": 2.0
  },
  "mempool.btc.hashrate": {
   "as_of": null,
-  "checked_at": "2026-12-12T01:30:20Z",
+  "checked_at": "2026-12-13T01:30:24Z",
   "coin": "btc",
-  "fetched_at": "2026-12-12T01:30:20Z",
+  "fetched_at": "2026-12-13T01:30:24Z",
   "id": "mempool.btc.hashrate",
   "metric": "hashrate",
   "reason": null,
   "source": "mempool",
   "status": "ok",
   "unit": "H/s",
-  "value": 9.407159002058304e+20
+  "value": 9.648297220154039e+20
  },
  "okx.btc.funding_rate_8h": {
   "as_of": "2026-12-13T01:02:30Z",
