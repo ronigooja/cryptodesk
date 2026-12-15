@@ -819,3 +819,4 @@
 {"changed": 14, "errors": ["fedwatch: field absent in response"], "facts": 26, "group": "macro", "missing": 10, "started": "2026-12-14T22:45:19Z", "unchanged": 12}
 {"changed": 36, "errors": [], "facts": 36, "group": "market", "missing": 0, "started": "2026-12-14T23:03:25Z", "unchanged": 0}
 {"changed": 4, "errors": ["coindesk: HTTP 429"], "facts": 148, "group": "news", "missing": 1, "skipped": 0, "started": "2026-12-14T23:13:29Z", "unchanged": 144}
+{"changed": 36, "errors": [], "facts": 36, "group": "market", "missing": 0, "started": "2026-12-15T00:03:21Z", "unchanged": 0}
