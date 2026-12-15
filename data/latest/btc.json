@@ -222,33 +222,33 @@
  },
  "deribit.btc.oi_call_total": {
   "as_of": null,
-  "checked_at": "2026-12-15T07:30:21Z",
+  "checked_at": "2026-12-15T08:22:19Z",
   "coin": "btc",
-  "fetched_at": "2026-12-15T07:30:21Z",
+  "fetched_at": "2026-12-15T08:22:19Z",
   "id": "deribit.btc.oi_call_total",
   "metric": "oi_call_total",
   "reason": null,
   "source": "deribit",
   "status": "ok",
   "unit": "BTC",
-  "value": 264141.1
+  "value": 262953.8
  },
  "deribit.btc.oi_put_total": {
   "as_of": null,
-  "checked_at": "2026-12-15T07:30:21Z",
+  "checked_at": "2026-12-15T08:22:19Z",
   "coin": "btc",
-  "fetched_at": "2026-12-15T07:30:21Z",
+  "fetched_at": "2026-12-15T08:22:19Z",
   "id": "deribit.btc.oi_put_total",
   "metric": "oi_put_total",
   "reason": null,
   "source": "deribit",
   "status": "ok",
   "unit": "BTC",
-  "value": 216841.2
+  "value": 215841.7
  },
  "deribit.btc.opt.2026-12-25.max_pain": {
   "as_of": null,
-  "checked_at": "2026-12-15T07:30:21Z",
+  "checked_at": "2026-12-15T08:22:19Z",
   "coin": "btc",
   "fetched_at": "2026-12-14T20:22:21Z",
   "id": "deribit.btc.opt.2026-12-25.max_pain",
