@@ -845,3 +845,4 @@
 {"changed": 4, "errors": [], "facts": 6, "group": "options", "missing": 0, "started": "2026-12-15T08:22:19Z", "unchanged": 2}
 {"changed": 36, "errors": ["deribit: HTTP 503"], "facts": 36, "group": "market", "missing": 6, "started": "2026-12-15T09:03:29Z", "unchanged": 0}
 {"changed": 1, "errors": ["coindesk: HTTP 429"], "facts": 147, "group": "news", "missing": 1, "skipped": 0, "started": "2026-12-15T09:13:18Z", "unchanged": 146}
+{"changed": 36, "errors": [], "facts": 36, "group": "market", "missing": 0, "started": "2026-12-15T10:03:22Z", "unchanged": 0}
