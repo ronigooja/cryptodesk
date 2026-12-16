@@ -884,3 +884,4 @@
 {"changed": 10, "conflicts": 0, "errors": [], "facts": 41, "group": "daily", "missing": 0, "skipped": 3773, "started": "2026-12-16T00:40:20Z", "unchanged": 31}
 {"changed": 36, "errors": [], "facts": 36, "group": "market", "missing": 0, "started": "2026-12-16T01:03:22Z", "unchanged": 0}
 {"changed": 0, "errors": ["coindesk: HTTP 429"], "facts": 147, "group": "news", "missing": 1, "skipped": 0, "started": "2026-12-16T01:13:23Z", "unchanged": 147}
+{"changed": 10, "errors": ["coinmetrics: field absent in response"], "facts": 12, "group": "onchain", "missing": 2, "started": "2026-12-16T01:30:19Z", "unchanged": 2}
