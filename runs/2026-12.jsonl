@@ -940,3 +940,4 @@
 {"changed": 36, "errors": [], "facts": 36, "group": "market", "missing": 0, "started": "2026-12-17T00:03:21Z", "unchanged": 0}
 {"changed": 1, "errors": ["coindesk: HTTP 429"], "facts": 147, "group": "news", "missing": 1, "skipped": 0, "started": "2026-12-17T00:13:27Z", "unchanged": 146}
 {"changed": 4, "errors": [], "facts": 6, "group": "options", "missing": 0, "started": "2026-12-17T00:22:21Z", "unchanged": 2}
+{"changed": 10, "conflicts": 0, "errors": [], "facts": 41, "group": "daily", "missing": 0, "skipped": 3776, "started": "2026-12-17T00:40:19Z", "unchanged": 31}
