@@ -8309,3 +8309,5 @@
 {"as_of": "2026-12-19T04:03:52Z", "coin": "eth", "fetched_at": "2026-12-19T04:03:46Z", "id": "deribit.eth.perp_mark_price", "metric": "perp_mark_price", "reason": null, "source": "deribit", "status": "ok", "unit": "USD", "value": 1556.05}
 {"as_of": "2026-12-19T04:03:52Z", "coin": "eth", "fetched_at": "2026-12-19T04:03:46Z", "id": "deribit.eth.funding_rate_8h", "metric": "funding_rate_8h", "reason": null, "source": "deribit", "status": "ok", "unit": "fraction", "value": 2e-06}
 {"as_of": "2026-12-19T04:00:00Z", "coin": "eth", "fetched_at": "2026-12-19T04:03:46Z", "id": "deribit.eth.dvol", "metric": "dvol", "reason": null, "source": "deribit", "status": "ok", "unit": "percent", "value": 72.26}
+{"as_of": null, "coin": "eth", "fetched_at": "2026-12-19T04:22:27Z", "id": "deribit.eth.oi_call_total", "metric": "oi_call_total", "reason": null, "source": "deribit", "status": "ok", "unit": "ETH", "value": 1186370.0}
+{"as_of": null, "coin": "eth", "fetched_at": "2026-12-19T04:22:27Z", "id": "deribit.eth.oi_put_total", "metric": "oi_put_total", "reason": null, "source": "deribit", "status": "ok", "unit": "ETH", "value": 673531.0}
